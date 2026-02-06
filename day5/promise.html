@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+   <script>
+     function demo(){
+    return new Promise((reslove,reject)=>{
+        let number = 5;
+        if (number%2==0){
+            reslove("the numher is divisible");
+        }else{
+            reject("the number ois o t divisible");
+        }
+    })
+}
+async function response(){
+    try{
+        let data = await demo();
+        console.log(data);
+    }catch(e){
+        console.log(e);
+    }
+        
+    }
+
+    response();
+   </script>
+</body>
+</html>

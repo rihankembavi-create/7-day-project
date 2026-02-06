@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <style>
+    .buttontag{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+       height: 100vh;
+    }
+   </style>
+</head>
+<body>
+   <div  class="buttontag">
+     <button onclick="clickme()">Change</button>
+   </div>
+    <script>
+        let color=["red","green","gray","yellow","blur","lightgreen","lightblur"]
+        let lengthofarray = color.length;
+        function clickme(){
+            let number = Math.ceil(Math.random()*(lengthofarray-1))
+            document.body.style.backgroundColor=color[number];
+        }
+        
+    </script>
+</body>
+</html>

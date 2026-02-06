@@ -1,0 +1,206 @@
+
+.firstdiv{
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    background-color: rgb(255, 255, 255);
+    margin-left: 120px;
+    margin-right: 120px;
+}
+.seconddiv{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.button-login{
+    height: 20px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    background-color: rgb(255, 255, 255);
+}
+.logoimg{
+    height: 50px;
+    width: 50px;
+    margin-left: 10px;
+}
+.perant-div{
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    background-color:rgb(255, 255, 255);
+}
+.div-key{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.thirddiv{
+    display: flex;
+    flex-direction: row;
+}
+.allcomponants{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-right: 10px;
+}
+
+.body-main{
+   
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+}
+.body-image{
+    height: 50vh;
+    width: 100%;
+    background-size: cover;
+}
+.search-button{
+    height: 55px;
+    width: 80px;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+    background-color: rgb(255, 68, 0);
+}
+.textbox-search{
+    height: 48px;
+    width: 20%;
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+    background-color: aliceblue;
+}
+.box{
+    height: 400px;
+    width: 400px;
+}
+.mainbox1{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    
+    height: 40vh;
+    gap: 20px;
+}
+.image{
+    height: 300px;
+    width: 400px;
+}
+h1{
+    text-align: center;
+}
+.second-button{
+    width: 52%;
+    background-color:rgb(10, 128, 32);
+    color: aliceblue;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-left: 24%;
+}
+.bottom-info{
+    border: black solid 3px;
+    background-color: black;
+}
+.orders{
+    display: flex;
+    flex-direction: column;
+    color: aliceblue;
+
+}
+.order-list{
+    gap: 60px;
+    display: flex;
+    flex-direction: row;
+    margin-left: 25%;
+    
+}
+.link-os{
+    height: 41px;
+    width: 130px;
+}
+.link-os-div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.feedback{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+
+}
+.sign-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: solid 3px black;
+    border-radius: 10px;
+    height: 300px;
+    width: 500px;
+}
+.signin-text-box{
+    height: 25px;
+    width: 400px;
+    align-items: center;
+    margin-left: 40px;
+    border-radius: 5px;
+    
+    
+}
+.sign-box-main-div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    
+
+}
+.signin-button-box{
+    height: 35px;
+    width: 408px;
+    margin-left: 40px;
+    border-radius: 5px;
+}
+.Mobile-number{
+    margin-left: 40px;
+}
+.sign-ptag{
+    margin-left: 40px;
+    margin-right: 40px;
+}
+.sign-h1tag{
+    margin-right: 320px;
+}
+.linked-dev{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+.order-list-img{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+}
+.Orderlist-main-cart{
+    
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+.Order-list-div{
+    text-align: center;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .maindiv{
+            border: solid 3px;
+            display: flex;
+            flex-direction: row;
+            justify-content: start;
+            align-items: center;
+            height: 100px;
+            background-color: rgb(255, 198, 198);
+        }
+    </style>
+</head>
+<body>
+
+   <div>
+    <div class="maindiv">
+     <input type="text" id="studentcountid" placeholder="Enter student count">
+    <button onclick="status()">Check</button>
+
+    
+   </div>
+   <h1 id="statusid"></h1>   
+    <h1 id="timerstatus"></h1>1
+   </div>
+
+    <script>
+        let message = document.getElementById("statusid");
+        let inputid = document.getElementById("studentcountid");
+        let timermessage = document.getElementById("timerstatus");
+
+        let count = 0;
+
+        let timer = setInterval(() => {
+            count++;
+            timermessage.textContent = "Timer: " + count;
+
+            if (count === 10) {
+                message.textContent = "Time is over! bomb blast";
+                clearInterval(timer);
+            }
+        }, 1000);
+
+        function status() {
+            if (inputid.value === "") {
+                alert("Please enter how many students left the class");
+                return;
+            }
+
+            let integervalue = parseInt(inputid.value);
+
+            if (integervalue === 60) {
+                message.textContent = "All students are out of the class";
+                clearInterval(timer);
+            } else {
+                message.textContent = "Some students are still inside";
+            }
+        }
+    </script>
+
+</body>
+</html>

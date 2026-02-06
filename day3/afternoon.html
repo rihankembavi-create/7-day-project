@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+    <div id="main-parent">
+
+    </div>
+    <script>
+        let maindiv = document.getElementById("main-parent");
+        console.log(maindiv);
+        let h1tag = document.createElement("h1");
+        h1tag.textContent="Hello world"
+        console.log(h1tag);
+        maindiv.appendChild(h1tag);
+
+        let inputtag = document.createElement("input");
+        console.log(inputtag);
+        maindiv.appendChild(inputtag);
+        
+        let buttontag = document.createElement("button");
+        buttontag.textContent="submit"
+        console.log(buttontag);
+        maindiv.appendChild(buttontag);
+
+        let ptag = document.createElement("p");
+        ptag.textContent="hi guys im rihan from BCA"
+        console.log(ptag);
+        maindiv.appendChild(ptag);
+    </script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+.div{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: brown;
+}
+.child-div{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.h1tag{
+    margin-left: 20px;
+}
+p{
+    margin-right:  10px;
+}
+.border{
+    border: solid black 5px;
+    height: 50px;
+    width: 50px;
+
+}
+ .box{
+            height: 200px;
+            width: 200px;
+            border: 5px solid black;
+            border-radius: 5px;
+        }
+        .mainbox1{
+             display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        gap: 20px;
+        }
+
+        .image{
+            height: 150px;
+            width: 200px;
+        }
+       
+ 

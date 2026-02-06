@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .image-container{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: start;
+            height: 80vh;
+        }
+        .main-container{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            height: 100hv;
+            
+        }
+        .bulb-style{
+            height: 200px;
+            width: 300px;
+        }
+        body{
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="image-container">
+            <img class="bulb-style" id="bulbid" src="https://png.pngtree.com/png-vector/20191015/ourmid/pngtree-light-bulb-vector-glowing-bright-light-bulb-icon-fluorescent-invention-3d-png-image_1788706.jpg" alt="bulb image">
+            <img class="bulb-style" id="catid" src="https://i.pinimg.com/736x/24/58/ed/2458ed5c912423af578888f2bab53031.jpg" alt="cat image">
+            <br>
+           
+        
+        <div>
+            <button onclick="bulbon()" style="background-color: rgb(13, 100, 2); padding: 10px; border-radius: 10%; width: 100px;">ON</button>
+            <button onclick="bulboff()" style="background-color: rgb(255, 3, 3); padding: 10px; border-radius: 10%; width: 100px;">OFF</button>
+        </div>
+        </div>
+    </div>
+    <script>
+        let bulbimage=document.getElementById("bulbid");
+        console.log(bulbimage);
+        let catimage=document.getElementById("catid");
+        console.log(catimage);
+        function bulbon(){
+            console.log("bulbon");
+            bulbimage.src="https://png.pngtree.com/png-vector/20191015/ourmid/pngtree-light-bulb-vector-glowing-bright-light-bulb-icon-fluorescent-invention-3d-png-image_1788706.jpg";
+            catimage.src="https://i.pinimg.com/736x/24/58/ed/2458ed5c912423af578888f2bab53031.jpg";
+        }
+        function bulboff(){
+            console.log("bulboff");
+            bulbimage.src="https://media.istockphoto.com/id/502789173/photo/light-bulb-concept.jpg?s=612x612&w=0&k=20&c=vJfSDuFJf_4UsQcUsdMNUfDkkNU6Bf9cTHF-n4-Zwvs=";
+            catimage.src="https://media.istockphoto.com/id/531429431/photo/cats-eyes-in-the-dark.jpg?s=612x612&w=0&k=20&c=ODmtBp5VTY0CHpA9Jsx-XRH4J3Kynf7qQ5KJRAFbcGU=";
+
+        }
+    </script>
+    
+</body>
+</html>

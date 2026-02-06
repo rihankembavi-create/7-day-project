@@ -1,0 +1,46 @@
+h1{
+    text-align: center;
+    background-color: aqua;
+    
+}
+h1:hover{
+    box-shadow: 10px 10px black;
+}
+p{
+    text-decoration: line-through;
+}
+.maindiv{
+    height: 200px;
+    width: 200px;
+    border: 5px solid black;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    
+}
+button{
+    background-color: aqua;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    border-top-left-radius: 70px;
+    border-bottom-right-radius: 70px ;
+}
+button:hover{
+    box-shadow: 10px 10px black;
+    
+}
+body{
+    margin-left: 20px;
+}
+.image-style{
+    height: 201px;
+    width: 201px;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.table-style{
+    border-color: rgb(0, 0, 0);
+}
